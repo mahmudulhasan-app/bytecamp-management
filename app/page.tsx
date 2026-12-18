@@ -211,9 +211,9 @@ export default function Home() {
         <Card className="w-full max-w-md shadow-xl border-slate-200">
           <CardHeader className="space-y-3 text-center">
             <div className="mx-auto w-14 h-14 rounded-2xl bg-emerald-600 flex items-center justify-center shadow-md">
-               <img
+                <img
     src="/logo.png"
-    alt="Logo"
+    alt="A"
     className="w-full h-full object-cover"
   />
             </div>
